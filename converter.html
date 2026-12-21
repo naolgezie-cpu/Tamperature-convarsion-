@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamperature convarsion</title>
+    <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+    <form>
+       <h1>Tamperature convarsion:</h1>
+        <input type="number" id="textbox" value="0"><br>
+
+        <input type="radio" id="tofarneheit" name="unit">
+        <label for="tofarneheit">celsius ➡️ farneheit</label><br>
+
+
+        
+        <input type="radio" id="tocelsius" name="unit">
+        <label for="tocelsius">farneheit ➡️ celsius</label><br>
+        <button type="button" onclick="convert()">Submit</button>
+        <p id="result"></p>
+
+</form >  
+   
+    <script src="converter.js"></script>
+</body>
+</html>
